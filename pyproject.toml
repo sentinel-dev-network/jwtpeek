@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwtpeek"
+version = "0.1.0"
+description = "Decode and inspect JWTs offline: human timestamps, expiry status, zero dependencies. Signature never verified."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Sentinel Dev Network"}]
+keywords = ["jwt", "decode", "inspect", "debug", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+]
+
+[project.scripts]
+jwtpeek = "jwtpeek:main"
+
+[project.urls]
+Homepage = "https://github.com/sentinel-dev-network/jwtpeek"
+
+[tool.setuptools]
+packages = ["jwtpeek"]
